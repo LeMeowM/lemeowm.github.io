@@ -113,7 +113,9 @@ Again important aspects seem to be:
 - Easy and public resources to learn and not only challenges, better if "solving" means explaining and not only flagging
 - Embodying the culture and norms that we take for granted in the community
 ### Competition
-Its all good to learn and go through training arcs but what are we really doing it for? In the past *the* CTF everyone would train for every year to show off at was `DEFCON CTF`, but as they are more industry-sided than player-sided at this point, and have too much historical importance for it to ever get away with reducing AI usage. If the only reason for playing `DEFCON QUALS` is to win, then the purpose of that CTF is to use as many tokens as possible, and not anything else we purport it to be.
+Its all good to learn and go through training arcs but what are we really doing it for? In the past *the* CTF everyone would train for every year to show off at was `DEFCON CTF`, but as they are more industry-sided than player-sided at this point, and have too much historical importance for it to ever get away with reducing AI usage. If the only reason for playing `DEFCON` qualifiers is to win, then the purpose of that CTF is to use as many tokens as possible, and not anything else we purport it to be.
+
+> Keep in mind that although I'm saying `DEFCON` quals was a tragedy, that does not change the importance of it within the CTF community's mind. In a similar sense, `ECSC` and `ICC`, alongside `DEFCON` form 3 of the most important pillars of the (**western**) CTF scene, and any changes we make to the community **has to** include them, or else it will never stick.
 
 Instead (bear with my jerking for a second), I feel like `LakeCTF 2026` is a better model for future competitive CTFs. We specifically went with an invite-only system, where we invited (mostly >:( ) trustworthy teams that could then choose to invite other teams with the risk that if the invited team was caught cheating, their parent team would be removed from the competition as well. This, alongside active monitoring of network connections and asking for people to submit writeups of their solves means that we wanted to put social pressure on both the organisation and the actual event to stop them from using AI, allowing for a more chill event overall.
 
@@ -145,7 +147,19 @@ Currently, we generally see people use the following solutions:
 To help the further survival of CTFs, I propose the following institutional and cultural changes
 ### Institutional changes
 
+Reminder that this is simply my ideas and need a LOT of workshopping before we can actually implement it, and this is *only* for the legacy systems. I will go on about what we want for the next generation later.
 
+Regardless of what we do, we need to make sure that `DEFCON`, `ECSC` and `ICC` follows, which given that `BBB` seems to be willing to play ball and `killerdog` has power, this might be easier than expected so long as we have good ideas to try out.
+
+1. Have a community-wide agreement on ruleset, either low- or no-LLM (organisers' choice), and organisation system. This could be by co-opting ctftime, or by creating a replacement platform. God knows ctftime is living on borrowed time.
+2. Work together with existing and new CTF organisers to help set up introduction CTFs, both for onboarding, as well as for people entering the community to be able to play competition CTFs.
+3. Set up some sort of Trust Factor system for teams. 
+	1. This could be top-down, with some central body believing the organisers of some CTF to be trustworthy enough to vet teams, as well as the fact they are using the standard ruleset, can mark the CTF as a way of gaining Trust from the community, somewhat like how CTFs give ctftime points currently. 
+	2. Furthermore, CTF organisers should be able to opt into some sort of ban-list to uphold multi-CTF bans for teams who cheat, to further the punishment. This could act like yellow cards in football, where you get warned but cannot play the next game and so on.
+	3. Given that the bans are handed out for not only their own CTFs using tools that if given to the wider community, would make AI detection harder, there should be an appeal process, as well as a private evidence sharing process to a central committee to handle such cases.
+	4. This could also be bottom-up, with certain teams we find trustworthy completely ignoring the scoreboards, and just caring about an internal league system, where we only really compete against teams we vet. This idea comes straight from `FluxFingers`'s https://flag-league.github.io/. I don't like this idea because I feel it doesn't really do enough.
+4. This approach would allow CTF's with in-person finals to only allow those with a certain level of Trust to qualify.
+5. Build infrastructure for this more standardised system, rCTF v2 is almost abandoned anyways, we might as well pick it up for our own sake. Or if `es3n1n` wants to do it himself that would be cool too.
 
 ### Cultural changes
 
@@ -153,9 +167,11 @@ To help the further survival of CTFs, I propose the following institutional and 
 
 # Ideas for the next generation Cybersecurity Competitions
 
-I'm going to be frank, I don't really care for this as much as the first, and although `killerdog` focused a lot on it, it is more of a problem for the organisers of national level competitions and of pedagogical philosophy for me than anything concrete, and hence my opinions are a lot more vague with less of a focus for possible solutions since I have no dog in the fight (grrrrr Team France pls take me this year).
+I'm going to be frank, I don't really care for this as much as the first, and although `killerdog` focused a lot on it, it is more of a problem for the organisers of national level competitions and of pedagogical philosophy for me than anything concrete, and hence my opinions are a lot more vague with less of a focus for possible solutions since I have no dog in the fight (grrrrr Team France pls take me this year ~~if you still exist~~).
 
+When discussing with `k4lizen` and `freddie` (which is not his real name? why call yourself freddie?), the question of what goal would this new generation gamified cybersecurity competition need to fulfil, and how would we sell it came up. For the first question, `k4lizen` brought up the point that if we need it to simulate real world cybersecurity, using AI and everything, why would we ever bother playing the gamified version, when doing the real thing has benefits such as bug bounties and perhaps even juicy 0-days? The answer we came up with was to give players a chance to interact with something more dangerous without the real risk of losing your job because "Sorry, when attempting to clean up my work, I accidentally deleted the entire database." from a bad prompt. For the second, `freddie` brought up the fact that the CTF brand is *extremely* strong, and doing anything to step away from it, even for a better format, would be throwing the baby away with the bathwater. I generally agree with this, and agree we should probably put it under the name of a different format instead of an entirely new system, sort of like how we have Jeopardy, A/D, and KOTH but they're still called CTFs.
 
+That being said, `killerdog` did, as an offhand, propose a sort of incident response simulation, where all teams have access to the same local model and some sort of simulated infrastructure, and have a cyberattack unleashed upon them, where they have to quickly decide what to prioritise and figure out what was seized and how. This plays with the risk of bad prompting, as well as fixes the inherent inequalities of everyone with their own LLM models.
 
 --- 
 notes from other players

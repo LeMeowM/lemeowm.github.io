@@ -196,7 +196,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -217,7 +217,7 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "d85208ed0bead895",
+  "active": "2ed9cfb497d93289",
   "lastOpenFiles": [
     "copilot/skills/obsidian-bases/SKILL.md",
     "copilot/skills/obsidian-bases/LICENSE",
