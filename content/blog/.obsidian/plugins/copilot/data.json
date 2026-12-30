@@ -1,0 +1,702 @@
+{
+  "userId": "760c4e76-817b-4853-94fc-7dcba6d7d91f",
+  "isPaidUser": false,
+  "isPlusUser": false,
+  "entitlementToken": "",
+  "entitlementExpiresAt": 0,
+  "plusLicenseKey": "",
+  "openAIApiKey": "",
+  "openAIOrgId": "",
+  "huggingfaceApiKey": "",
+  "cohereApiKey": "",
+  "anthropicApiKey": "",
+  "googleApiKey": "",
+  "openRouterAiApiKey": "",
+  "xaiApiKey": "",
+  "mistralApiKey": "",
+  "deepseekApiKey": "",
+  "siliconflowApiKey": "",
+  "defaultChainType": "llm_chain",
+  "defaultModelKey": "",
+  "contextTurns": 15,
+  "userSystemPrompt": "",
+  "openAIProxyBaseUrl": "",
+  "stream": true,
+  "copilotFolder": "copilot",
+  "copilotRootHistory": [
+    "copilot"
+  ],
+  "upgradedToV8FromLegacy": false,
+  "defaultSaveFolder": "copilot/copilot-conversations",
+  "defaultConversationTag": "copilot-conversation",
+  "autosaveChat": true,
+  "autoAttachActiveNote": true,
+  "noteSelectionToolbar": true,
+  "enableTabManagement": false,
+  "chatTabsOnboardingSeen": true,
+  "defaultOpenArea": "view",
+  "defaultSendShortcut": "enter",
+  "customPromptsFolder": "copilot/copilot-custom-prompts",
+  "qaExclusions": "copilot",
+  "qaInclusions": "",
+  "chatNoteContextPath": "",
+  "chatNoteContextTags": [],
+  "debug": false,
+  "maxSourceChunks": 30,
+  "enableInlineCitations": true,
+  "groqApiKey": "",
+  "activeModels": [],
+  "lexicalSearchRamLimit": 100,
+  "promptUsageTimestamps": {},
+  "promptSortStrategy": "timestamp",
+  "chatHistorySortStrategy": "recent",
+  "projectsFolder": "copilot/projects",
+  "defaultConversationNoteName": "{$topic}@{$date}_{$time}",
+  "inlineEditCommands": [],
+  "projectList": [],
+  "lastDismissedVersion": null,
+  "lastShownStartupVersion": null,
+  "passMarkdownImages": true,
+  "enableAutonomousAgent": true,
+  "enableCustomPromptTemplating": true,
+  "enableSelfHostMode": false,
+  "enableMiyo": false,
+  "enableMiyoSearchSkill": true,
+  "miyoSearchAll": false,
+  "miyoExtraSearchFolders": [],
+  "miyoSearchMaxResults": 20,
+  "miyoSearchMaxVariants": 2,
+  "relevantNotesLiveUpdate": true,
+  "miyoServerUrl": "",
+  "selfHostSearchProvider": "firecrawl",
+  "firecrawlApiKey": "",
+  "perplexityApiKey": "",
+  "parallelApiKey": "",
+  "exaApiKey": "",
+  "supadataApiKey": "",
+  "enableMiyoDocumentProcessing": true,
+  "enableLexicalBoosts": true,
+  "suggestedDefaultCommands": false,
+  "autonomousAgentEnabledToolIds": [
+    "localSearch",
+    "readNote",
+    "webSearch",
+    "pomodoro",
+    "youtubeTranscription",
+    "writeFile",
+    "editFile"
+  ],
+  "reasoningEffort": "low",
+  "verbosity": "medium",
+  "quickCommandIncludeNoteContext": true,
+  "autoAcceptEdits": false,
+  "diffViewMode": "split",
+  "userSystemPromptsFolder": "copilot/system-prompts",
+  "defaultSystemPromptTitle": "",
+  "autoCompactThreshold": 128000,
+  "convertedDocOutputFolder": "",
+  "agentMode": {
+    "byok": {},
+    "activeBackend": "claude",
+    "backends": {},
+    "debugFullFrames": true,
+    "offerFeedbackCards": true,
+    "notificationSound": true,
+    "notificationSoundId": "piano",
+    "skills": {
+      "folder": "copilot/skills",
+      "builtinPreferences": {
+        "copilot-web-search": {
+          "disabled": true
+        },
+        "copilot-web-fetch": {
+          "disabled": true
+        },
+        "json-canvas": {
+          "disabledAgents": [
+            "claude",
+            "codex"
+          ]
+        }
+      }
+    },
+    "lastProject": "c5b4d58e-c2a8-42f4-83b8-46c0ffdb34fb",
+    "deviceProfiles": {
+      "7a42131a-1f7f-42f9-b59e-2771195ec4b1": {
+        "claudeCliPath": "/opt/homebrew/bin/claude"
+      }
+    }
+  },
+  "providers": {
+    "13d846f0-e399-4769-b28b-f6af85d799d9": {
+      "providerType": "anthropic",
+      "displayName": "Claude",
+      "origin": {
+        "kind": "agent",
+        "agentType": "claude"
+      },
+      "requiresApiKey": false,
+      "providerId": "13d846f0-e399-4769-b28b-f6af85d799d9",
+      "addedAt": 1797936186628,
+      "apiKeyKeychainId": null
+    }
+  },
+  "configuredModels": [
+    {
+      "providerId": "13d846f0-e399-4769-b28b-f6af85d799d9",
+      "info": {
+        "id": "default",
+        "displayName": "Default (recommended)",
+        "description": "Opus 5.6 · For complex work and everyday tasks"
+      },
+      "configuredModelId": "792c22fb-a054-441d-96a7-5c1022efd59f",
+      "configuredAt": 1797936187304
+    },
+    {
+      "providerId": "13d846f0-e399-4769-b28b-f6af85d799d9",
+      "info": {
+        "id": "opus",
+        "resolvedModelId": "claude-opus-5-6",
+        "displayName": "Opus 5.6",
+        "description": "For complex work and everyday tasks"
+      },
+      "configuredModelId": "9c88d9a6-b7d6-4844-acfb-54890bd1d1c1",
+      "configuredAt": 1797936187305
+    },
+    {
+      "providerId": "13d846f0-e399-4769-b28b-f6af85d799d9",
+      "info": {
+        "id": "fable",
+        "resolvedModelId": "claude-fable-5-2",
+        "displayName": "Fable 5.2",
+        "description": "For your toughest challenges"
+      },
+      "configuredModelId": "7a63cb63-312f-4796-b8f5-c190d63ef3d2",
+      "configuredAt": 1797936187305
+    },
+    {
+      "providerId": "13d846f0-e399-4769-b28b-f6af85d799d9",
+      "info": {
+        "id": "sonnet",
+        "resolvedModelId": "claude-sonnet-5-6",
+        "displayName": "Sonnet 5.6",
+        "description": "Most efficient for simpler tasks"
+      },
+      "configuredModelId": "1a4a18eb-ecf1-4012-8daa-aae58c9b4851",
+      "configuredAt": 1797936187305
+    },
+    {
+      "providerId": "13d846f0-e399-4769-b28b-f6af85d799d9",
+      "info": {
+        "id": "haiku",
+        "resolvedModelId": "claude-haiku-5-5",
+        "displayName": "Haiku 5.5",
+        "description": "Fastest for quick answers"
+      },
+      "configuredModelId": "b93868ed-d898-437b-8dfc-738f57bf2705",
+      "configuredAt": 1797936187305
+    },
+    {
+      "providerId": "13d846f0-e399-4769-b28b-f6af85d799d9",
+      "info": {
+        "id": "claude-opus-5-5",
+        "displayName": "Opus 5.5",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-09-22",
+        "cost": {
+          "input": 4,
+          "output": 20,
+          "cacheRead": 0.2,
+          "cacheWrite": 5
+        },
+        "resolvedModelId": "claude-opus-5-5",
+        "description": "For complex work and everyday tasks"
+      },
+      "configuredModelId": "4216f058-0c91-4338-b299-3495f84ed6d5",
+      "configuredAt": 1797941249039
+    },
+    {
+      "providerId": "13d846f0-e399-4769-b28b-f6af85d799d9",
+      "info": {
+        "id": "claude-sonnet-5-5",
+        "displayName": "Sonnet 5.5",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-09-28",
+        "cost": {
+          "input": 2,
+          "output": 10,
+          "cacheRead": 0.1,
+          "cacheWrite": 2.5
+        },
+        "resolvedModelId": "claude-sonnet-5-5",
+        "description": "Most efficient for simpler tasks"
+      },
+      "configuredModelId": "ff725e28-aa39-48cc-bfcb-a3e6d5e790e2",
+      "configuredAt": 1797941249040
+    },
+    {
+      "providerId": "13d846f0-e399-4769-b28b-f6af85d799d9",
+      "info": {
+        "id": "claude-fable-5-1",
+        "displayName": "Fable 5.1",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-09-01",
+        "cost": {
+          "input": 10,
+          "output": 50,
+          "cacheRead": 0.25,
+          "cacheWrite": 12.5
+        },
+        "resolvedModelId": "claude-fable-5-1",
+        "description": "For your toughest challenges"
+      },
+      "configuredModelId": "2a2707a8-211e-495f-9023-359afa373702",
+      "configuredAt": 1797941249040
+    },
+    {
+      "providerId": "13d846f0-e399-4769-b28b-f6af85d799d9",
+      "info": {
+        "id": "claude-haiku-4-5-20251001",
+        "displayName": "Haiku 4.5",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 200000,
+          "output": 64000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2025-10-15",
+        "cost": {
+          "input": 1,
+          "output": 5,
+          "cacheRead": 0.1,
+          "cacheWrite": 1.25
+        },
+        "resolvedModelId": "claude-haiku-4-5-20251001",
+        "description": "Fastest for quick answers"
+      },
+      "configuredModelId": "15c07402-3029-4276-966c-d85212771deb",
+      "configuredAt": 1797941249040
+    },
+    {
+      "providerId": "13d846f0-e399-4769-b28b-f6af85d799d9",
+      "info": {
+        "id": "claude-sonnet-5",
+        "displayName": "Sonnet 5",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-06-29",
+        "cost": {
+          "input": 2,
+          "output": 10,
+          "cacheRead": 0.2,
+          "cacheWrite": 2.5
+        },
+        "resolvedModelId": "claude-sonnet-5",
+        "description": "Most efficient for simpler tasks"
+      },
+      "configuredModelId": "ac747522-275f-4dc8-b4a1-f47130f6f2d5",
+      "configuredAt": 1797941249040
+    },
+    {
+      "providerId": "13d846f0-e399-4769-b28b-f6af85d799d9",
+      "info": {
+        "id": "claude-opus-5",
+        "displayName": "Opus 5",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-07-24",
+        "cost": {
+          "input": 5,
+          "output": 25,
+          "cacheRead": 0.5,
+          "cacheWrite": 6.25
+        },
+        "resolvedModelId": "claude-opus-5",
+        "description": "For complex work and everyday tasks"
+      },
+      "configuredModelId": "170a5b65-4574-4574-9bdf-a31fab8f9991",
+      "configuredAt": 1797941249040
+    },
+    {
+      "providerId": "13d846f0-e399-4769-b28b-f6af85d799d9",
+      "info": {
+        "id": "claude-fable-5",
+        "displayName": "Fable 5",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-06-07",
+        "cost": {
+          "input": 10,
+          "output": 50,
+          "cacheRead": 1,
+          "cacheWrite": 12.5
+        },
+        "resolvedModelId": "claude-fable-5",
+        "description": "For your toughest challenges"
+      },
+      "configuredModelId": "0cbaee19-25a2-4402-8f6e-daf044de485a",
+      "configuredAt": 1797941249040
+    },
+    {
+      "providerId": "13d846f0-e399-4769-b28b-f6af85d799d9",
+      "info": {
+        "id": "claude-opus-4-8",
+        "displayName": "Opus 4.8",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-05-28",
+        "cost": {
+          "input": 5,
+          "output": 25,
+          "cacheRead": 0.5,
+          "cacheWrite": 6.25
+        },
+        "resolvedModelId": "claude-opus-4-8",
+        "description": "For complex work and everyday tasks"
+      },
+      "configuredModelId": "87518ad9-ffe5-46ee-927c-24579573f447",
+      "configuredAt": 1797941249040
+    },
+    {
+      "providerId": "13d846f0-e399-4769-b28b-f6af85d799d9",
+      "info": {
+        "id": "claude-opus-4-7",
+        "displayName": "Opus 4.7",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-04-14",
+        "cost": {
+          "input": 5,
+          "output": 25,
+          "cacheRead": 0.5,
+          "cacheWrite": 6.25
+        },
+        "resolvedModelId": "claude-opus-4-7",
+        "description": "For complex work and everyday tasks"
+      },
+      "configuredModelId": "2a975dd2-ada5-49e5-a186-a723368dd411",
+      "configuredAt": 1797941249040
+    },
+    {
+      "providerId": "13d846f0-e399-4769-b28b-f6af85d799d9",
+      "info": {
+        "id": "claude-opus-4-6",
+        "displayName": "Opus 4.6",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-02-04",
+        "cost": {
+          "input": 5,
+          "output": 25,
+          "cacheRead": 0.5,
+          "cacheWrite": 6.25
+        },
+        "resolvedModelId": "claude-opus-4-6",
+        "description": "For complex work and everyday tasks"
+      },
+      "configuredModelId": "d6a0e251-5739-43b9-962b-cbcd7edd7761",
+      "configuredAt": 1797941249040
+    }
+  ],
+  "backends": {
+    "claude": {
+      "enabledModels": [
+        "792c22fb-a054-441d-96a7-5c1022efd59f",
+        "9c88d9a6-b7d6-4844-acfb-54890bd1d1c1",
+        "1a4a18eb-ecf1-4012-8daa-aae58c9b4851",
+        "b93868ed-d898-437b-8dfc-738f57bf2705"
+      ]
+    }
+  },
+  "copilotPlusCatalog": {
+    "models": [
+      {
+        "id": "copilot-plus-flash",
+        "displayName": "Copilot Plus Flash",
+        "description": "The default model: fastest responses and the most quota.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "glm-5.2",
+        "displayName": "GLM-5.2",
+        "description": "A frontier open-weight model.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "glm-5.3-flash",
+        "displayName": "GLM-5.3-Flash",
+        "description": "Fast, cost-efficient coding and long-horizon agent tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "deepseek-v4-pro",
+        "displayName": "DeepSeek V4 Pro",
+        "description": "A top-tier model for the hardest reasoning and agentic tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "deepseek-v4.1-flash",
+        "displayName": "DeepSeek V4.1 Flash",
+        "description": "Fast multimodal reasoning for coding and agentic tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "mimo-v2.6-flash",
+        "displayName": "MiMo V2.6 Flash",
+        "description": "Cost-effective model for everyday use.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "minimax-m3",
+        "displayName": "MiniMax M3",
+        "description": "Long-context model for coding and agentic tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 524288
+        }
+      }
+    ],
+    "defaultEnabledIds": [
+      "copilot-plus-flash",
+      "glm-5.3-flash",
+      "deepseek-v4.1-flash"
+    ]
+  },
+  "copilotPlusModelChoices": {},
+  "connectors": [],
+  "customConnectors": [],
+  "miyoConnectionMode": "local",
+  "_keychainVaultId": "246eaa42",
+  "settingsVersion": 17
+}
