@@ -55,13 +55,13 @@ It logically follows that:
 ### The CTF Organiser
 Simply put, a CTF organiser writes challenges for them to be solved. 
 
-Woah. What a breakthrough.
-
 But more seriously, the more important question is do we even consider someone who put your challenge to an AI who immediately spit the flag out to have really *solved* the challenge? Most members of the community would say no.
 
-
-#todo: i dont like this paragraph
+#todo: i dont like this paragraph, need to rewrite it so it flows better and then add more details
 The current state of having to write challenges that might not even be seen by a human, or having to police the compliance of AI regulation is not sustainable for the future of CTF competitions. I personally am a committee member of `polygl0ts`, who organised `LakeCTF` this year with a novel format of being invite-only and requiring an explanation of each solved challenge in the form of a writeup. The workload for us administrators was impossible to keep up with and although we are a decently small organising team, the shadow of AI permeating over the community needs to allow for the organisation to be easier.
+
+The workload problem was threefold:
+- Our team was small, and ironically, the 
 
 ### The Cybersecurity Industry
 
@@ -69,13 +69,28 @@ Historically, CTFs used to be a great manner to show off to industry members tha
 
 The problem is that modern CTFs no longer reflect the state of cybersecurity in the wider world. The skills required are simply not the same anymore. A few examples that were given during our discussions were things like setting up environments, being able to write quick and dirty python scripts.
 
-I had an interesting discussion with `ChrisWe`, a fellow `Organizers` member and future president of `flagbot` and `Organizers` whilst writing this who vehemently disagreed with me on this point. He states that as a baseline, CTFs have been an unrepresentative simulacra of cybersecurity for ages, with epitomes of categories like the extreme userspace pwns being a brainjerking event that has absolutely no basis in reality other than puzzlesolving. CTFs as a concept are meant to require you to be good at problem solving and learning stuff fast, and the existence of AI within cybersecurity does not change that this will still be a valuable skill to have. Like the invention of the calculator didn't stop people from needing to learn arithmetic, the development of LLMs still need us to be able to quickly pick up what is going on. Regardless, this view of CTFs still requires it to be low-LLM as a minimum for it to still function as a fun mental game that shows off important skills in this day and age.
-
-He also told me elite pwners will mald about the userspace comment and that they should "seethe harder". I don't play pwn; don't @ me, this is all his opinion.
-
 ## What does this mean?
 
 Simply put, our current state of CTFs are completely incompatible with the future with AI, and hence we need to handle 2 different problems: what will (legacy) CTFs look like in the future, and what do we want to replace CTFs as a way for people to use as a gateway into security that still uses LLMs?
+
+## Disagreements and other opinions
+
+### ChrisWe
+I had an interesting discussion with `ChrisWe`, a fellow `Organizers` member and future president of `flagbot` and `Organizers` whilst writing this who vehemently disagreed with me on the point that CTFs are only recently losing connection to cybersecurity research. He states that as a baseline, CTFs have been an unrepresentative simulacra of cybersecurity for ages, with epitomes of categories like the extreme userspace pwns being a brainjerking event that has absolutely no basis in reality other than puzzlesolving. CTFs as a concept are meant to require you to be good at problem solving and learning stuff fast, and the existence of AI within cybersecurity does not change that this will still be a valuable skill to have. Like the invention of the calculator didn't stop people from needing to learn arithmetic, the development of LLMs still need us to be able to quickly pick up what is going on. Regardless, this view of CTFs still requires it to be low-LLM as a minimum for it to still function as a fun mental game that shows off important skills in this day and age.
+
+He also told me elite pwners will mald about the userspace comment and that they should "seethe harder". I don't play pwn; don't @ me, this is all his opinion.
+
+I personally see this view as understandable, but still does not change the need to display to those holding the wallets (defence companies and government agencies) that we are willing to move on to the 21st century and integrate AI into our competitions.
+
+### k4lizen
+
+### freddie
+
+### Crazyman
+During `Cyber Mimic Defense Finals`, I reached out to `Crazyman` from `r3kapig` who was slopping like we are today since over a year ago, and hence has been blackpilled much much earlier than us. He is also something like the closest thing to a Chinese equivalent to `killerdog` I can contact in a normal capacity, which gives me a nice alternative viewpoint.
+
+
+
 
 # The Future of Legacy CTFs (Jeopardy and A/D)
 
@@ -177,7 +192,7 @@ Whatever system we end up selecting, we as a community must trust that it works,
 
 ## Open Problems
 
-Although I propose a lot of solutions, there still exists a large amount of problems I have not considered, or I have considered and don't really know how to solve. Here are a short list of them that I believe are important:
+Although I propose a lot of solutions, there still exists a large amount of problems I have not considered, or I have considered and don't really know how to solve. Here are a short list of them that I believe are important. I will keep this updated as I come up with new ones.
 
 - Should we allow tools that were written by AI in no-LLM CTFs if they were published before the CTF started? It might seem easy to say yes, but then should we allow teams to use personally LLM generated snippets from before the competition started? How would we be able to tell apart some pre-generated internal tool from slopping during the competition?
 - Given that the internet is changing to be more and more catered to serving LLMs instead of humans querying for data, is it even possible for CTFs to be human lead in the future?
@@ -187,6 +202,8 @@ Furthermore, there are a lot more ideas that the fellow members of the community
 # Ideas for the next generation Cybersecurity Competitions
 
 I'm going to be frank, I don't really care for this as much as the first (because I like playing the old CTFs), and although `killerdog` focused a lot on it, it is more of a problem for the organisers of national level competitions and of pedagogical philosophy for me than anything concrete, and hence my opinions are a lot more vague with less of a focus for possible solutions since I have no dog in the fight (grrrrr Team France pls take me this year ~~if you still exist~~).
+
+That being said, this part is going to be a LOT less organised than the previous section, simply due to the fact that this post is already inching slowly towards 5000 words and I want to post this sometime this year (I failed).
 
 When discussing with `k4lizen` and `freddie` (which is not his real name? why call yourself freddie?), the question of what *goal* would this new generation gamified cybersecurity competition need to fulfil, and how would we sell it came up. For the first question, `k4lizen` brought up the point that if we need it to simulate real world cybersecurity, using AI and everything, why would we ever bother playing the gamified version, when doing the real thing has benefits such as bug bounties and perhaps even juicy 0-days? The answer we came up with was to give players a chance to interact with something more dangerous without the real risk of losing your job because "Sorry, when attempting to clean up my work, I accidentally deleted the entire database." from a bad prompt. For the second, `freddie` brought up the fact that the CTF brand is *extremely* strong, and doing anything to step away from it, even for a better format, would be throwing the baby away with the bathwater. I generally agree with this, and agree we should probably put it under the name of a different format instead of an entirely new system, sort of like how we have Jeopardy, A/D, and KOTH but they're still called CTFs.
 

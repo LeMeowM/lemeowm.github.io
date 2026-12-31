@@ -120,7 +120,6 @@
         }
       }
     },
-    "lastProject": "c5b4d58e-c2a8-42f4-83b8-46c0ffdb34fb",
     "deviceProfiles": {
       "7a42131a-1f7f-42f9-b59e-2771195ec4b1": {
         "claudeCliPath": "/opt/homebrew/bin/claude"
