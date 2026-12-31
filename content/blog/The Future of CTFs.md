@@ -88,7 +88,7 @@ I personally see this view as understandable, but still does not change the need
 ### Crazyman
 Between `LakeCTF Quals` and `Cyber Mimic Defense Finals`, I reached out to `Crazyman` from `r3kapig` who was warned for having invited a team who ended up not playing whilst inviting another team who got banned for cheating, circumventing our tree-based ban system. I want to note this is not his fault that the child team did this, but that was the context of why i reached out to him. Regardless, he has been slopping like we are today since over a year ago, and hence has been blackpilled much much earlier than us. He is also something like the closest thing to a Chinese equivalent to `killerdog` I can contact in a normal capacity, which gives me a nice alternative viewpoint.
 
-Generally he believes that competitive CTFs have "absolutely no future", though he finds that a pity. He doesn't think it can return even to how it was in 2025; comparing CTF players to textile workers displaced by the spinning jenny since AI easily thinks of things he couldn't manage in a whole day. He derives this mainly due to his belief that online detection will never be good enough to catch all cheaters, as anyone half decent can ask for a hint and use that to beat 90% of other players without it ever being detectable, kind of like the chess grandmaster with a buzzer up his ass which buzzes whenever he is on a critical move.
+Generally he believes that competitive CTFs have "absolutely no future", though he finds that a pity. He doesn't think it can return even to how it was in 2025; comparing CTF players to textile workers displaced by the spinning jenny since AI easily thinks of things he couldn't manage in a whole day. He derives this mainly due to his belief that online detection will never be good enough to catch all cheaters, as anyone half decent can ask for a hint and use that to beat 90% of other players without it ever being detectable, kind of like the chess grandmaster with a buzzer up his ass which buzzes whenever he is on a critical move being a solid 500 elo above one without. This lack of trust then breeds resentment which is not good for community building. His hypothetical is a team with no known Linux kernel experts beating a team with established ones to first blood on a kernel challenge; he admits they may simply have new talent, but says it's hard not to wonder, and by wondering, its hard to ever treat them as part of the community.
 
 
 lack of trust -> the hypothetical team without kpwn experts blooding a kpwn chall, ai ban can never be truly 100%, since like killerdog said "i can full clear any crypto section with like 5 questions to chatgpt even if it doesnt give me the flag and i will be able to explain every single step"
@@ -157,13 +157,7 @@ After all this, we still end up with one question: how much LLM is too much LLM?
 Furthermore, how would online CTFs ever delineate between the two? As a baseline, developing AI detection infrastructure is something most people agree would be good, but there would be no way of detecting the difference between the low-LLM and no-LLM except for the honour system, or draconic acts such as installing keyloggers or screenrecorders for all players. Furthermore, would it even be worth it to build up shared infrastructure if that would give a standardised system for slopper to test against? 
 
 I don't have any answers for this, we prefer enforcing that no LLMs interact with the platform, and trusting the honour system that people don't slop our challenges locally, but at the end of the day this is still an area that needs further discussion.
-## Current Solutions
 
-Currently, we generally see people use the following solutions:
-- Ostrich algorithm (only open bracket): `DEFCON CTF`, most small CTFs
-- Low/no LLM leaderboard alongside fullslop leaderboard: most large ish CTFs
-- Only low/no LLMs: 
-- Invite only + no LLMs: 
 ## My Proposal
 
 To help the further survival of CTFs, I propose the following institutional and cultural changes
