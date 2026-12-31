@@ -132,7 +132,7 @@ I would suggest a more all encompassing culture of vetting for players for such 
 
 After all this, we still end up with one question: how much LLM is too much LLM? We at `polygl0ts` believe that CTFs are a mental exercise anyways, why delegate? There are other teams that disagree, instead bringing up the strange local maxima of pre-slopping CTFs to have everything set up and organised before the CTF even starts, which again has to interact with LLMs and shows off the inequality.
 
-Furthermore, how would online CTFs ever delineate between the two? As a baseline, developing AI detection infrastructure is something most people agree would be good, but there would be no way of detecting the difference between the low-LLM and no-LLM except for the honour system, or draconic acts such as installing keyloggers or screenrecorders for all players. Furthermore, would it even be worth it to build up shard infrastructure if that would give a standardised system for slopper to test against? 
+Furthermore, how would online CTFs ever delineate between the two? As a baseline, developing AI detection infrastructure is something most people agree would be good, but there would be no way of detecting the difference between the low-LLM and no-LLM except for the honour system, or draconic acts such as installing keyloggers or screenrecorders for all players. Furthermore, would it even be worth it to build up shared infrastructure if that would give a standardised system for slopper to test against? 
 
 I don't have any answers for this, we prefer enforcing that no LLMs interact with the platform, and trusting the honour system that people don't slop our challenges locally, but at the end of the day this is still an area that needs further discussion.
 ## Current Solutions
@@ -169,7 +169,20 @@ For as long as I have been playing CTFs, the only 2 real rules we had set up was
 
 This liberal view on the competition allowed the scene to grow fast in a quite grassroots way. The low barrier of entry for hosting your own CTF meant any random high schooler with an internet connection and a weekend to kill writing challenges could host a competition for their high school club. In fact, this was how I got into it.
 
-Unfortunately, this also causes the culture to lean in a very laissez-faire manner, given that the whole goal is to get past security with all manners at your disposition; and given the young adult, mostly male (at least when starting out :3) population of players, is it really a wonder that 
+Unfortunately, this also causes the culture to lean in a very laissez-faire manner, given that the whole goal is to get past security with all manners at your disposition; and given the young adult, mostly male (at least when starting out :3) population of players, is it really a wonder that we have trouble with any forms of authority? Is it really that strange that as soon as it was discovered that AI could solve challenges faster than us, we jumped on that to improve our scores?
+
+Then it also shouldn't be much of a surprise that I believe we would need to shift our culture to be able to shift to a better form. Chess as a game could never work if people expected Grandmasters to play against Stockfish and a 12 year old with an engine on his phone all in the same competition. Competitive programming has gone through the same problems, and the community became so paranoid that the USACO team dropped their entire top cohort out of fears of cheating.
+
+Whatever system we end up selecting, we as a community must trust that it works, and have a similar enough view on AI usage that by the time people are engrained enough in the community to attend competitive events, they are comfortable with the idea that LLMs are a great tool for learning, but not a tool for cutting corners at getting good *results* at CTFs.
+
+## Open Problems
+
+Although I propose a lot of solutions, there still exists a large amount of problems I have not considered, or I have considered and don't really know how to solve. Here are a short list of them that I believe are important:
+
+- Should we allow tools that were written by AI in no-LLM CTFs if they were published before the CTF started? It might seem easy to say yes, but then should we allow teams to use personally LLM generated snippets from before the competition started? How would we be able to tell apart some pre-generated internal tool from slopping during the competition?
+- Given that the internet is changing to be more and more catered to serving LLMs instead of humans querying for data, is it even possible for CTFs to be human lead in the future?
+
+Furthermore, there are a lot more ideas that the fellow members of the community have written up here: https://hedgedoc.cit.tum.de/ScgrE9uVToislXbvW--EUA
 
 # Ideas for the next generation Cybersecurity Competitions
 
