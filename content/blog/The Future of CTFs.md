@@ -19,7 +19,7 @@ I'll try to attribute the ideas to whoever came up with them, but if not stated,
 
 # The State of the Union
 
-CTF's at the moment is having a midlife crisis: its losing it's identity as it cannot do what it set out to. CTFs can no longer reflect an accurate image of what cybersecurity looks like in the real world, and instead will have to become a sort of simulacra of it, like how chess stands in for battle tactics.
+CTF's at the moment is having a midlife crisis: its losing it's identity as it cannot do what it set out to. LLM usage is destroying the competitive integrity and CTFs can no longer reflect an accurate image of what cybersecurity looks like in the real world, and instead will have to become a sort of simulacra of it, like how chess stands in for battle tactics.
 
 ## Shareholder perspectives :vomit_face:
 
@@ -69,9 +69,13 @@ Historically, CTFs used to be a great manner to show off to industry members tha
 
 The problem is that modern CTFs no longer reflect the state of cybersecurity in the wider world. The skills required are simply not the same anymore. A few examples that were given during our discussions were things like setting up environments, being able to write quick and dirty python scripts.
 
+#todo finish this part
+
 ## What does this mean?
 
 Simply put, our current state of CTFs are completely incompatible with the future with AI, and hence we need to handle 2 different problems: what will (legacy) CTFs look like in the future, and what do we want to replace CTFs as a way for people to use as a gateway into security that still uses LLMs?
+
+#todo more implications
 
 ## Disagreements and other opinions
 
@@ -84,6 +88,7 @@ I personally see this view as understandable, but still does not change the need
 
 ### k4lizen
 
+#todo
 
 ### Crazyman
 Between `LakeCTF Quals` and `Cyber Mimic Defense Finals`, I reached out to `Crazyman` from `r3kapig` who was warned for having invited a team who ended up not playing whilst inviting another team who got banned for cheating, circumventing our tree-based ban system. I want to note this is not his fault that the child team did this, but that was the context of why i reached out to him. Regardless, he has been slopping like we are today since over a year ago, and hence has been blackpilled much much earlier than us. He is also something like the closest thing to a Chinese equivalent to `killerdog` I can contact in a normal capacity, which gives me a nice alternative viewpoint.
