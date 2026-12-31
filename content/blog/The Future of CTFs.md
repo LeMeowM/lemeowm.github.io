@@ -84,12 +84,11 @@ I personally see this view as understandable, but still does not change the need
 
 ### k4lizen
 
-### freddie
 
 ### Crazyman
 Between `LakeCTF Quals` and `Cyber Mimic Defense Finals`, I reached out to `Crazyman` from `r3kapig` who was warned for having invited a team who ended up not playing whilst inviting another team who got banned for cheating, circumventing our tree-based ban system. I want to note this is not his fault that the child team did this, but that was the context of why i reached out to him. Regardless, he has been slopping like we are today since over a year ago, and hence has been blackpilled much much earlier than us. He is also something like the closest thing to a Chinese equivalent to `killerdog` I can contact in a normal capacity, which gives me a nice alternative viewpoint.
 
-Generally he believes that competitive CTFs have "absolutely no future", though he finds that a pity. He doesn't think it can return even to how it was in 2025; comparing CTF players to textile workers displaced by the spinning jenny since AI easily thinks of things he couldn't manage in a whole day. He derives this mainly due to his belief that online detection will never be good enough to catch all cheaters, as 
+Generally he believes that competitive CTFs have "absolutely no future", though he finds that a pity. He doesn't think it can return even to how it was in 2025; comparing CTF players to textile workers displaced by the spinning jenny since AI easily thinks of things he couldn't manage in a whole day. He derives this mainly due to his belief that online detection will never be good enough to catch all cheaters, as anyone half decent can ask for a hint and use that to beat 90% of other players without it ever being detectable, kind of like the chess grandmaster with a buzzer up his ass which buzzes whenever he is on a critical move.
 
 
 lack of trust -> the hypothetical team without kpwn experts blooding a kpwn chall, ai ban can never be truly 100%, since like killerdog said "i can full clear any crypto section with like 5 questions to chatgpt even if it doesnt give me the flag and i will be able to explain every single step"
