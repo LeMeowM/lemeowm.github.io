@@ -216,7 +216,8 @@ When discussing with `k4lizen` and `freddie` (which is not his real name? why ca
 That being said, `killerdog` did propose a sort of incident response simulation, where all teams have access to the same local model and some sort of simulated infrastructure, and have a cyberattack unleashed upon them, where they have to quickly decide what to prioritise and figure out what was seized and how. This plays with the risk of bad prompting, as well as fixes the inherent inequalities of everyone with their own LLM models.
 
 --- 
-notes from other players
+
+notes from other players, remove before posting:
 
 **Freddies notes**:
 - appeasing existing CTF players, a nostalgia trip
