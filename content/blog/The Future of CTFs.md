@@ -102,7 +102,7 @@ hypocrisy -> people dont write challenges for humans: looking at you l3ak, talk 
 
 
 
-
+#todo finish
 
 # The Future of Legacy CTFs (Jeopardy and A/D)
 
